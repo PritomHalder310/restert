@@ -40,9 +40,19 @@
   </div>
 
   <!-- Right -->
-  <div class="navbar-end">
-    <i class="fa-solid fa-cart-arrow-down text-xl"></i>
-  </div>
+  <div class="navbar-end relative">
+
+  <button id="cart-btn" class="relative">
+    <i class="fa-solid fa-cart-arrow-down text-2xl text-blue-600"></i>
+
+    <!-- Cart Count -->
+    <span id="cart-count"
+      class="absolute -top-2 -right-2 bg-red-500 text-white text-xs px-2 py-0.5 rounded-full">
+      0
+    </span>
+  </button>
+
+</div>
 
 </header>
 
@@ -82,6 +92,11 @@
     </button>
 
   </div>
+
+  <!-- Loader -->
+<div id="loader" class="flex justify-center items-center py-20">
+  <span class="loading loading-spinner loading-lg text-blue-600"></span>
+</div>
 
   <!-- Products Grid -->
   <div id="product-container"
@@ -152,6 +167,26 @@
   </div>
 
 </footer>
+
+<!-- Cart Modal -->
+<dialog id="cart-modal" class="modal">
+  <div class="modal-box max-w-2xl">
+    <h3 class="font-bold text-lg mb-4">Your Cart</h3>
+
+    <div id="cart-items" class="space-y-4 max-h-80 overflow-y-auto"></div>
+
+    <div class="border-t pt-4 mt-4 flex justify-between font-bold">
+      <span>Total:</span>
+      <span id="cart-total">$0</span>
+    </div>
+
+    <div class="modal-action">
+      <form method="dialog">
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
 
 <script src="products.js"></script>
 
