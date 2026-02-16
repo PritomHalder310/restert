@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- title and logo -->
+    <title> SwiftCart </title>
+    <link rel="stylesheet" href="./assets/logo.png">
+
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <!-- font integration -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+     <!-- tailwind+daisyui  -->
+      <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+
+
+      <!-- stylesheet -->
+        <link rel="stylesheet" href="./style.css">
+</head>
+  
+<body>
+
+
+<header class="navbar bg-white px-6 md:px-20 py-4">
+
+  <!-- Logo -->
+  <div class="navbar-start">
+    <div class="text-blue-500 font-bold text-3xl">
+      SwiftCart
+    </div>
+  </div>
+     <!--Desktop Menu -->
+  <div class="navbar-center hidden md:flex">
+    <ul class="menu menu-horizontal px-1 font-semibold gap-4">
+      <li><button class="hover:text-blue-700">Home</button></li>
+      <li><a href="products.html" class="hover:text-blue-700">Products</a></li>
+      <li><button class="hover:text-blue-700">About</button></li>
+      <li><button class="hover:text-blue-700">Contact</button></li>
+    </ul>
+  </div>
+       <!-- Cart -->
+  <div class="navbar-end">
+    <i class="fa-solid fa-cart-arrow-down text-xl mr-4"></i>
+    <div class="dropdown dropdown-end md:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </div>
+      <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-4 shadow bg-base-100 rounded-box w-40 font-semibold">
+        <li><a>Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a>About</a></li>
+        <li><a>Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+</header>
+
+
+    
+        
+    <!-- Banner -->
+     <section class="box flex items-center">
+    <div class="px-6 md:px-20 text-center md:text-left">
+
+        <div class="font-bold text-3xl md:text-5xl text-white">
+            Best Collection For You
+        </div>
+
+        <div class="text-gray-400 mt-5 text-sm md:text-base">
+            Discover the latest trends in fashion, electronics, and more. <br>Shop with confidence and style at SwiftCart.
+              </div>
+           <a href="products.html" class="btn btn-primary mt-6">Shop Now</a>
+
+    </div>
+</section>
+<!-- Why Choose Us Section -->
+<section class="bg-gray-100 py-20 px-6 md:px-20">
+
+  <!-- Title -->
+  <div class="text-center mb-14">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+      Why Choose Us </h2>
+    <p class="text-gray-600 mt-4">
+      We provide the best shopping experience with top-notch services.
+    </p>
+  </div>
+
+  <!-- Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <!-- Card 1 -->
+    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition duration-300">
+      <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-100 text-blue-600 text-2xl -mt-15">
+        <i class="fa-solid fa-truck"></i>
+      </div>
+       <h3 class="font-bold text-lg text-gray-800 mb-3 mt-10 ">
+        Fast Delivery
+      </h3>
+
+      <p class="text-gray-500 text-sm font-semibold">
+        Get your orders delivered to your <br> doorstep  quickly  and  efficiently.
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition duration-300">
+
+      <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-100 text-blue-600 text-2xl -mt-15">
+        <i class="fa-solid fa-headphones"></i>
+      </div>
+
+      <h3 class="font-bold text-lg text-gray-800 mb-3 mt-10 ">
+        24/7 Support
+      </h3>
+
+      <p class="text-gray-500 text-sm font-semibold">
+        Our support team is available around the <br> clock to assist you.
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition duration-300">
+
+      <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-100 text-blue-600 text-2xl -mt-15">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+
+      <h3 class="font-bold text-lg text-gray-800 mb-3 mt-10 ">
+        Secure Payment
+      </h3>
+
+      <p class="text-gray-500 text-sm font-semibold">
+        Experience safe and secure transactions <br> with our encrypted payment systems.
+      </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition duration-300">
+
+      <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-100 text-blue-600 text-2xl -mt-15">
+        <i class="fa-solid fa-rotate"></i>
+      </div>
+
+      <h3 class="font-bold text-lg text-gray-800 mb-3 mt-10 ">
+        Easy Returns
+      </h3>
+
+      <p class="text-gray-500 text-sm font-semibold">
+        Not satisfied? Return your products easily <br> within 30 days.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Trending Now Section -->
+<section class="py-20 px-6 md:px-20 bg-white">
+  <div class="mb-12">
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">
+      Trending Now
+    </h2>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+    <!-- Product 1 -->
+    <div class="bg-gray-50 rounded-xl p-4 shadow-sm hover:shadow-lg transition duration-300">
+      <div class="bg-gray-200 rounded-lg overflow-hidden">
+        <img src="./img/81fPKd-2AYL._AC_SL1500_t.png" alt="Product"
+             class="w-full h-64 object-cover">
+      </div>
+
+      <!-- Content -->
+      <div class="mt-4">
+
+        <!-- Category + Rating -->
+        <div class="flex justify-between items-center text-sm mb-2">
+          <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-full text-xs">
+            Men's Clothing
+          </span>
+          <span class="text-yellow-500 text-xs flex items-center gap-1">
+            <i class="fa-solid fa-star"></i> 4.8 (120)
+          </span>
+        </div>
+        <h3 class="font-semibold text-gray-800">
+          Fjallraven Backpack
+        </h3>
+        <p class="text-gray-700 font-bold mt-2">
+          $109.95
+        </p>
+        <div class="flex gap-3 mt-4">
+          <button class="flex-1 border border-gray-300 py-2 rounded-lg text-sm hover:bg-gray-100 transition">
+            <i class="fa-regular fa-eye mr-1"></i> Details
+          </button>
+
+          <button class="flex-1 bg-blue-600 text-white py-2 rounded-lg text-sm hover:bg-blue-700 transition">
+            <i class="fa-solid fa-cart-plus mr-1"></i> Add
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="bg-gray-50 rounded-xl p-4 shadow-sm hover:shadow-lg transition duration-300">
+
+      <div class="bg-gray-200 rounded-lg overflow-hidden">
+        <img src="./img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png" alt="Product"
+             class="w-full h-64 object-cover">
+      </div>
+
+      <div class="mt-4">
+       <div class="flex justify-between items-center text-sm mb-2">
+          <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-full text-xs">
+            Men's Clothing
+          </span>
+          <span class="text-yellow-500 text-xs flex items-center gap-1">
+            <i class="fa-solid fa-star"></i> 4.5 (98)
+          </span>
+        </div>
+        <h3 class="font-semibold text-gray-800">
+          Slim Fit T-Shirt
+        </h3>
+
+        <p class="text-gray-700 font-bold mt-2">
+          $22.30
+        </p>
+        <div class="flex gap-3 mt-4">
+          <button class="flex-1 border border-gray-300 py-2 rounded-lg text-sm hover:bg-gray-100 transition">
+            <i class="fa-regular fa-eye mr-1"></i> Details
+          </button>
+          <button class="flex-1 bg-blue-600 text-white py-2 rounded-lg text-sm hover:bg-blue-700 transition">
+            <i class="fa-solid fa-cart-plus mr-1"></i> Add
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="bg-gray-50 rounded-xl p-4 shadow-sm hover:shadow-lg transition duration-300">
+
+      <div class="bg-gray-200 rounded-lg overflow-hidden">
+        <img src="./img/71li-ujtlUL._AC_UX679_t.png" alt="Product"
+             class="w-full h-64 object-cover">
+      </div>
+
+      <div class="mt-4">
+
+        <div class="flex justify-between items-center text-sm mb-2">
+          <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-full text-xs">
+            Men's Clothing
+          </span>
+
+          <span class="text-yellow-500 text-xs flex items-center gap-1">
+            <i class="fa-solid fa-star"></i> 4.7 (150)
+          </span>
+        </div>
+
+        <h3 class="font-semibold text-gray-800">
+          Cotton Jacket
+        </h3>
+
+        <p class="text-gray-700 font-bold mt-2">
+          $55.99
+        </p>
+
+        <div class="flex gap-3 mt-4">
+          <button class="flex-1 border border-gray-300 py-2 rounded-lg text-sm hover:bg-gray-100 transition">
+            <i class="fa-regular fa-eye mr-1"></i> Details
+          </button>
+
+          <button class="flex-1 bg-blue-600 text-white py-2 rounded-lg text-sm hover:bg-blue-700 transition">
+            <i class="fa-solid fa-cart-plus mr-1"></i> Add
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-slate-900 text-gray-300 pt-16 pb-8 px-6 md:px-20">
+
+  <!-- Top Footer Content -->
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+
+    <!-- Logo + Description -->
+    <div>
+      <h2 class="text-2xl font-bold text-blue-400 mb-4">
+        SwiftCart
+      </h2>
+      <p class="text-sm text-gray-400 leading-6">
+        Your one-stop shop for all your fashion and lifestyle needs.
+        Quality products, fast delivery, and excellent support.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-white font-semibold mb-4 uppercase text-sm">
+        Quick Links
+      </h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-blue-400 transition">Home</a></li>
+        <li><a href="#" class="hover:text-blue-400 transition">Products</a></li>
+        <li><a href="#" class="hover:text-blue-400 transition">About</a></li>
+        <li><a href="#" class="hover:text-blue-400 transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div>
+      <h3 class="text-white font-semibold mb-4 uppercase text-sm">
+        Support
+      </h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-blue-400 transition">FAQ</a></li>
+        <li><a href="#" class="hover:text-blue-400 transition">Shipping</a></li>
+        <li><a href="#" class="hover:text-blue-400 transition">Returns</a></li>
+        <li><a href="#" class="hover:text-blue-400 transition">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div>
+      <h3 class="text-white font-semibold mb-4 uppercase text-sm">
+        Subscribe to our Newsletter
+      </h3>
+      <p class="text-sm text-gray-400 mb-4">
+        The latest news, articles, and resources, sent to your inbox weekly.
+      </p>
+
+      <div class="flex">
+        <input type="email" placeholder="Enter your email"
+          class="w-full px-3 py-2 rounded-l-lg text-sm text-gray-800 focus:outline-none">
+        <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 text-sm rounded-r-lg">
+          Subscribe
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Divider -->
+  <div class="border-t border-gray-700 my-8"></div>
+
+  <!-- Bottom Footer -->
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+
+    <p class="text-sm text-gray-500 text-center md:text-left">
+      © 2025 SwiftCart, Inc. All rights reserved.
+    </p>
+
+    <!-- Social Icons -->
+    <div class="flex space-x-4 text-gray-400 text-lg">
+      <a href="#" class="hover:text-blue-400 transition">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+      <a href="#" class="hover:text-blue-400 transition">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+      <a href="#" class="hover:text-blue-400 transition">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="#" class="hover:text-blue-400 transition">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+      <a href="#" class="hover:text-blue-400 transition">
+        <i class="fa-regular fa-envelope"></i>
+      </a>
+    </div>
+
+  </div>
+
+</footer>
+
+
+</body>
+</html>
